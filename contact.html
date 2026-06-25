@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><title>Contact</title><link rel="stylesheet" href="css/style.css"></head><body>
+
+<header><nav><h2>TechNova</h2><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="product.html">Product</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav></header>
+<div class="container">
+<h1>Contact / Registration</h1>
+<form>
+<label>Full Name</label><input type="text" required minlength="3">
+<label>Email</label><input type="email" required>
+<label>Phone</label><input type="tel" pattern="[0-9]{10}" required>
+<label>Date</label><input type="date" required>
+<label>Plan</label>
+<select required><option value="">Select</option><option>Basic</option><option>Pro</option><option>Enterprise</option></select>
+<div class="radio-group">Gender:
+<input type="radio" name="g" required> Male
+<input type="radio" name="g"> Female</div>
+<div class="check-group">
+<input type="checkbox"> Technology
+<input type="checkbox"> Business
+<input type="checkbox"> Marketing
+</div>
+<label>Message</label><textarea rows="5"></textarea>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</form></div><footer><p>Email: info@technova.com | Follow us on social media</p></footer></body></html>
